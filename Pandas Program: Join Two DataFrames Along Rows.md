@@ -59,3 +59,4 @@ print(result_data)
 <img width="522" height="440" alt="image" src="https://github.com/user-attachments/assets/a09eff7f-85ce-4276-ba31-770bdb36e1e5" />
 
 ## Result
+Thus, the Python program using Pandas to join student_data1 and student_data2 along rows using pd.concat() with axis=0 and assign all data to a new DataFrame was written, executed, and the output was verified successfully.
